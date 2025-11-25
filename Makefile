@@ -7,7 +7,7 @@ SRC = cub3d.c rey_casting.c horizontal_inter.c textures.c \
 
 OBJS = ${SRC:.c=.o}
 
-CFLAGS =  -Wall -Werror -Wextra  -O3 -ffast-math
+CFLAGS =  -Wall -Werror -Wextra  -O3 -ffast-math -g3 -fsanitize=address
 
 CC = cc
 
